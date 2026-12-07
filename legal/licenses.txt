@@ -1,6 +1,6 @@
 Third-party software and fonts used on this website, with their licences.
 Everything else on this website, including text, photographs, graphics, and original designs, is (c) 2026 Haider Shafiq. All rights reserved.
-Credit: https://haidershafiq.netlify.app/
+Credit: https://haidershafiq.vercel.app/
 
 ==============================================================================
 three.js r180 (https://threejs.org)

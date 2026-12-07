@@ -8,11 +8,11 @@ Use VS Code Live Server and open `index.html` through Live Server. The project u
 
 ## Deploy
 
-Upload this folder to Netlify (or another static host). Publish directory is this folder. No Node.js backend, database, API server, or build command is required.
+Deploy this folder to Vercel; the project is static and needs no build command or backend. The `_redirects` file is for an existing Netlify deployment: it permanently forwards every path to the Vercel site. Vercel handles HTTPS for its domain automatically.
 
-The canonical site URL is `https://haidershafiq.netlify.app/`. On Netlify, `_redirects` forces HTTP requests to HTTPS and serves `error.html` with a 404 status for unknown paths. Other static hosts need their own HTTPS redirect and custom 404-page configuration; VS Code Live Server does not read Netlify redirect rules. `robots.txt` points to `sitemap.xml`, which lists the canonical, indexable pages.
+The canonical site URL is `https://haidershafiq.vercel.app/`. `robots.txt` points to `sitemap.xml`, which lists the canonical, indexable pages. Other static hosts need their own HTTPS redirect and custom 404-page configuration; VS Code Live Server does not read Netlify redirect rules.
 
-The root-level `googleca0913bad2a9b1c8.html` file verifies this site with Google Search Console. Deploy the site, then complete verification in Search Console and submit `https://haidershafiq.netlify.app/sitemap.xml`. Google decides when and whether pages are indexed; sitemap submission and indexing requests do not guarantee inclusion.
+The root-level `google3edaa0f3d54bdc39.html` file verifies this site with Google Search Console. Deploy the site, then complete verification in Search Console and submit `https://haidershafiq.vercel.app/sitemap.xml`. Google decides when and whether pages are indexed; sitemap submission and indexing requests do not guarantee inclusion.
 
 ## Contact form
 
